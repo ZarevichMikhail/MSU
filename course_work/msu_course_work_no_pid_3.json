@@ -1,0 +1,732 @@
+{
+  "format": "mars-lab",
+  "version": 2,
+  "formulaProjectId": "formula-project-ae413ea2-a187-43d3-9d0c-22a298c118fa",
+  "savedAt": "2026-12-14T05:37:38.509Z",
+  "variants": [
+    {
+      "id": "v1",
+      "name": "Схема 1",
+      "scenes": {
+        "logic": {
+          "blocks": [
+            {
+              "uid": "n100",
+              "compId": "sau_first_order",
+              "label": "Ts1",
+              "x": -39,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "811",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "0.02",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n101",
+              "compId": "sau_first_order",
+              "label": "Ts2",
+              "x": 171,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "6.165e-4",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "0.12",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n102",
+              "compId": "sau_first_order",
+              "label": "Ts3",
+              "x": 396,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "9.81",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "1.0",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n104",
+              "compId": "sau_integrator",
+              "label": "X1",
+              "x": 636,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение интегратора"
+                },
+                {
+                  "name": "dt",
+                  "value": "1.0",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n107",
+              "compId": "sau_first_order",
+              "label": "Ts6",
+              "x": 876,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "1.0",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "0.05",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "1.0",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n109",
+              "compId": "l_scope",
+              "label": "OSC1",
+              "x": 1116,
+              "y": 174,
+              "attrs": [
+                {
+                  "name": "Каналов",
+                  "value": "1",
+                  "unit": "",
+                  "type": "number"
+                },
+                {
+                  "name": "Земля каналов",
+                  "value": "Общая",
+                  "type": "combo",
+                  "options": [
+                    "Общая",
+                    "Независимые",
+                    "Виртуальная (поток данных)"
+                  ]
+                }
+              ]
+            },
+            {
+              "uid": "n110",
+              "compId": "sau_step",
+              "label": "Step1",
+              "x": -429,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Значение до ступени"
+                },
+                {
+                  "name": "final",
+                  "value": "1.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Значение после ступени"
+                },
+                {
+                  "name": "step_time",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Время ступенчатого воздействия"
+                }
+              ]
+            },
+            {
+              "uid": "n111",
+              "compId": "l_sum",
+              "label": "X2",
+              "x": -206,
+              "y": 164,
+              "attrs": [
+                {
+                  "name": "Знаки",
+                  "value": "+ −",
+                  "unit": "",
+                  "type": "combo",
+                  "options": [
+                    "+ +",
+                    "+ −",
+                    "− +"
+                  ],
+                  "label": "Знаки коэффициентов входов",
+                  "option_labels": {
+                    "+ +": "Оба входа складываются (+ +)",
+                    "+ −": "Первый вход прибавляется, второй вычитается (+ −)",
+                    "− +": "Первый вход вычитается, второй прибавляется (− +)"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "n112",
+              "compId": "junction",
+              "label": "J1",
+              "x": 1075,
+              "y": 220,
+              "attrs": []
+            }
+          ],
+          "wires": [
+            {
+              "from": [
+                "n100",
+                1
+              ],
+              "to": [
+                "n101",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 129,
+                    "y": 216
+                  },
+                  {
+                    "x": 171,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n101",
+                1
+              ],
+              "to": [
+                "n102",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 339,
+                    "y": 216
+                  },
+                  {
+                    "x": 396,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n102",
+                1
+              ],
+              "to": [
+                "n104",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 564,
+                    "y": 216
+                  },
+                  {
+                    "x": 584,
+                    "y": 216
+                  },
+                  {
+                    "x": 584,
+                    "y": 215
+                  },
+                  {
+                    "x": 616,
+                    "y": 215
+                  },
+                  {
+                    "x": 616,
+                    "y": 216
+                  },
+                  {
+                    "x": 636,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n104",
+                1
+              ],
+              "to": [
+                "n107",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 804,
+                    "y": 216
+                  },
+                  {
+                    "x": 876,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n110",
+                0
+              ],
+              "to": [
+                "n111",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": -261,
+                    "y": 216
+                  },
+                  {
+                    "x": -233,
+                    "y": 216
+                  },
+                  {
+                    "x": -233,
+                    "y": 206
+                  },
+                  {
+                    "x": -206,
+                    "y": 206
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n111",
+                2
+              ],
+              "to": [
+                "n100",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": -84,
+                    "y": 216
+                  },
+                  {
+                    "x": -39,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n107",
+                1
+              ],
+              "to": [
+                "n112",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 1044,
+                    "y": 216
+                  },
+                  {
+                    "x": 1075,
+                    "y": 216
+                  },
+                  {
+                    "x": 1075,
+                    "y": 220
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n112",
+                0
+              ],
+              "to": [
+                "n111",
+                1
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 1075,
+                    "y": 220
+                  },
+                  {
+                    "x": 1075,
+                    "y": 285
+                  },
+                  {
+                    "x": -210,
+                    "y": 285
+                  },
+                  {
+                    "x": -210,
+                    "y": 300
+                  },
+                  {
+                    "x": -206,
+                    "y": 300
+                  },
+                  {
+                    "x": -206,
+                    "y": 226
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n109",
+                0
+              ],
+              "to": [
+                "n112",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 1116,
+                    "y": 219
+                  },
+                  {
+                    "x": 1096,
+                    "y": 219
+                  },
+                  {
+                    "x": 1096,
+                    "y": 220
+                  },
+                  {
+                    "x": 1075,
+                    "y": 220
+                  }
+                ]
+              }
+            }
+          ],
+          "groups": []
+        },
+        "object": {
+          "blocks": [],
+          "wires": []
+        },
+        "visual": {
+          "blocks": [],
+          "wires": []
+        },
+        "lab": {
+          "blocks": [],
+          "wires": []
+        }
+      },
+      "vlayout": {
+        "logic:n109": {
+          "w": 710,
+          "h": 500
+        },
+        "logic:n110": {
+          "w": 780,
+          "h": 500
+        }
+      }
+    }
+  ],
+  "active": "v1",
+  "simulation": {
+    "duration": "5",
+    "speed": "Макс. скорость (Free run)",
+    "solver": {
+      "profile": "balanced",
+      "backend": "sparse",
+      "options": {},
+      "atol_by_uid": {}
+    }
+  },
+  "labDefinition": {
+    "format": "mars-lab",
+    "version": 2,
+    "id": "lab-power-supply-01",
+    "metadata": {
+      "title": "Исследование электрической цепи",
+      "description": "Демонстрационная лабораторная ORPHYS",
+      "revision": 0,
+      "status": "draft"
+    },
+    "model": {
+      "variants": []
+    },
+    "labUi": {
+      "startPageId": "workspace",
+      "pages": [
+        {
+          "id": "workspace",
+          "title": "Рабочая область",
+          "internal": true,
+          "root": {
+            "id": "root",
+            "type": "grid",
+            "props": {
+              "columns": 1,
+              "gap": 12
+            },
+            "children": []
+          }
+        }
+      ],
+      "theme": {}
+    },
+    "bindings": [],
+    "workflow": {
+      "steps": [],
+      "admissionPolicy": {}
+    },
+    "scenarioLibrary": {
+      "version": 1,
+      "sets": []
+    },
+    "studentPermissions": {
+      "scheme": "view",
+      "writable": [
+        "object.o_r.Сопротивление"
+      ]
+    },
+    "reportSpec": {
+      "title": "Отчёт по лабораторной работе",
+      "gost": {
+        "preset": "lab-report-default",
+        "fontBody": "Times New Roman",
+        "fontSizePt": 14,
+        "lineSpacing": 1.5,
+        "marginsCm": {
+          "left": 3,
+          "right": 1.5,
+          "top": 2,
+          "bottom": 2
+        },
+        "firstLineIndentCm": 1.25,
+        "pageNumbers": true,
+        "titlePage": {
+          "enabled": true,
+          "organization": "",
+          "department": "",
+          "discipline": "",
+          "cityYear": ""
+        },
+        "figureCaption": "Рисунок {n} — {label}",
+        "tableCaption": "Таблица {n} — {label}"
+      },
+      "headerSlots": [
+        {
+          "id": "student",
+          "type": "text",
+          "label": "Студент",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "student"
+        },
+        {
+          "id": "group",
+          "type": "text",
+          "label": "Группа",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "group"
+        },
+        {
+          "id": "teacher",
+          "type": "text",
+          "label": "Преподаватель",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "teacher"
+        },
+        {
+          "id": "variant",
+          "type": "text",
+          "label": "Вариант",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "variant"
+        }
+      ],
+      "sections": [],
+      "templateId": "",
+      "templateDoc": "",
+      "templateSpecPath": "",
+      "labNo": ""
+    },
+    "integrations": {
+      "moodle": {
+        "courseId": "",
+        "theoryUrl": "",
+        "quizId": ""
+      },
+      "executionProfiles": [
+        {
+          "id": "local-virtual",
+          "accessMode": "local",
+          "signalSource": "virtual",
+          "runtimeKind": "simulation",
+          "adapter": "mars-simulation"
+        },
+        {
+          "id": "local-real",
+          "accessMode": "local",
+          "signalSource": "real",
+          "runtimeKind": "hardware",
+          "adapter": "stand-io"
+        },
+        {
+          "id": "remote-virtual",
+          "accessMode": "remote",
+          "signalSource": "virtual",
+          "runtimeKind": "demo",
+          "adapter": "demo-playback"
+        },
+        {
+          "id": "remote-real",
+          "accessMode": "remote",
+          "signalSource": "real",
+          "runtimeKind": "hardware",
+          "adapter": "stand-io"
+        }
+      ],
+      "studentSignalSource": {
+        "local": "virtual",
+        "remote": "real"
+      }
+    }
+  }
+}

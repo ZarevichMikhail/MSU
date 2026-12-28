@@ -1,0 +1,1248 @@
+{
+  "format": "mars-lab",
+  "version": 2,
+  "formulaProjectId": "formula-project-ae413ea2-a187-43d3-9d0c-22a298c118fa",
+  "savedAt": "2026-12-13T21:17:56.212Z",
+  "variants": [
+    {
+      "id": "v1",
+      "name": "Схема 1",
+      "scenes": {
+        "logic": {
+          "blocks": [
+            {
+              "uid": "n100",
+              "compId": "sau_first_order",
+              "label": "Ts1",
+              "x": -39,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "811",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "0.02",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n101",
+              "compId": "sau_first_order",
+              "label": "Ts2",
+              "x": 176,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "6.165e-4",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "0.12",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n102",
+              "compId": "sau_first_order",
+              "label": "Ts3",
+              "x": 396,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "9.81",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "1.0",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n104",
+              "compId": "sau_integrator",
+              "label": "X1",
+              "x": 666,
+              "y": 178,
+              "attrs": [
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение интегратора"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n105",
+              "compId": "sau_first_order",
+              "label": "Ts4",
+              "x": 661,
+              "y": 353,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "1.0",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "0.05",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n106",
+              "compId": "sau_first_order",
+              "label": "Ts5",
+              "x": 906,
+              "y": 353,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "1.0",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "0.02",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n107",
+              "compId": "sau_first_order",
+              "label": "Ts6",
+              "x": 911,
+              "y": 178,
+              "attrs": [
+                {
+                  "name": "K",
+                  "value": "1.0",
+                  "unit": "д.е.",
+                  "type": "number",
+                  "label": "Коэффициент передачи K"
+                },
+                {
+                  "name": "T",
+                  "value": "0.05",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Постоянная времени T"
+                },
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Начальное значение"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта"
+                }
+              ]
+            },
+            {
+              "uid": "n103",
+              "compId": "pid",
+              "label": "VelPID",
+              "x": -254,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "setpoint",
+                  "value": "0",
+                  "unit": "°C",
+                  "type": "number",
+                  "label": "Задание температуры"
+                },
+                {
+                  "name": "Kp",
+                  "value": "1.305",
+                  "unit": "",
+                  "type": "number",
+                  "label": "Пропорциональный коэффициент Kp"
+                },
+                {
+                  "name": "Ki",
+                  "value": "1.58",
+                  "unit": "1/с",
+                  "type": "number",
+                  "label": "Интегральный коэффициент Ki"
+                },
+                {
+                  "name": "Kd",
+                  "value": "0.1",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Дифференциальный коэффициент Kd"
+                },
+                {
+                  "name": "u_min",
+                  "value": "-10.0",
+                  "unit": "",
+                  "type": "number",
+                  "label": "Минимальный управляющий сигнал"
+                },
+                {
+                  "name": "u_max",
+                  "value": "10.0",
+                  "unit": "",
+                  "type": "number",
+                  "label": "Максимальный управляющий сигнал"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта ПИД-регулятора"
+                },
+                {
+                  "name": "reverse",
+                  "value": "true",
+                  "type": "combo",
+                  "options": [
+                    "true",
+                    "false"
+                  ],
+                  "label": "Обратное направление регулирования",
+                  "option_labels": {
+                    "true": "Обратное действие",
+                    "false": "Прямое действие"
+                  }
+                },
+                {
+                  "name": "Каскад",
+                  "value": "Нет",
+                  "type": "combo",
+                  "options": [
+                    "Нет",
+                    "Главный",
+                    "Промежуточный",
+                    "Замыкающий"
+                  ]
+                },
+                {
+                  "name": "ov_sign",
+                  "value": "-1 · закрытие снижает T (АВО)",
+                  "unit": "влияние резерв. актуатора",
+                  "type": "combo",
+                  "options": [
+                    "-1 · закрытие снижает T (АВО)",
+                    "+1 · закрытие повышает T"
+                  ],
+                  "label": "Знак воздействия резервного привода"
+                },
+                {
+                  "name": "Уставка ведомого при низком спросе",
+                  "value": "",
+                  "unit": "",
+                  "type": "number",
+                  "placeholder": "напр. 45 (больше расход)"
+                },
+                {
+                  "name": "Уставка ведомого при высоком спросе",
+                  "value": "",
+                  "unit": "",
+                  "type": "number",
+                  "placeholder": "напр. 15 (меньше расход)"
+                }
+              ]
+            },
+            {
+              "uid": "n108",
+              "compId": "pid",
+              "label": "PosPID",
+              "x": -634,
+              "y": 163,
+              "attrs": [
+                {
+                  "name": "setpoint",
+                  "value": "0",
+                  "unit": "°C",
+                  "type": "number",
+                  "label": "Задание температуры"
+                },
+                {
+                  "name": "Kp",
+                  "value": "1.779",
+                  "unit": "",
+                  "type": "number",
+                  "label": "Пропорциональный коэффициент Kp"
+                },
+                {
+                  "name": "Ki",
+                  "value": "0",
+                  "unit": "1/с",
+                  "type": "number",
+                  "label": "Интегральный коэффициент Ki"
+                },
+                {
+                  "name": "Kd",
+                  "value": "0.0",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Дифференциальный коэффициент Kd"
+                },
+                {
+                  "name": "u_min",
+                  "value": "-10",
+                  "unit": "",
+                  "type": "number",
+                  "label": "Минимальный управляющий сигнал"
+                },
+                {
+                  "name": "u_max",
+                  "value": "10.0",
+                  "unit": "",
+                  "type": "number",
+                  "label": "Максимальный управляющий сигнал"
+                },
+                {
+                  "name": "dt",
+                  "value": "0.001",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Шаг расчёта ПИД-регулятора"
+                },
+                {
+                  "name": "reverse",
+                  "value": "true",
+                  "type": "combo",
+                  "options": [
+                    "true",
+                    "false"
+                  ],
+                  "label": "Обратное направление регулирования",
+                  "option_labels": {
+                    "true": "Обратное действие",
+                    "false": "Прямое действие"
+                  }
+                },
+                {
+                  "name": "Каскад",
+                  "value": "Нет",
+                  "type": "combo",
+                  "options": [
+                    "Нет",
+                    "Главный",
+                    "Промежуточный",
+                    "Замыкающий"
+                  ]
+                },
+                {
+                  "name": "ov_sign",
+                  "value": "-1 · закрытие снижает T (АВО)",
+                  "unit": "влияние резерв. актуатора",
+                  "type": "combo",
+                  "options": [
+                    "-1 · закрытие снижает T (АВО)",
+                    "+1 · закрытие повышает T"
+                  ],
+                  "label": "Знак воздействия резервного привода"
+                },
+                {
+                  "name": "Уставка ведомого при низком спросе",
+                  "value": "",
+                  "unit": "",
+                  "type": "number",
+                  "placeholder": "напр. 45 (больше расход)"
+                },
+                {
+                  "name": "Уставка ведомого при высоком спросе",
+                  "value": "",
+                  "unit": "",
+                  "type": "number",
+                  "placeholder": "напр. 15 (меньше расход)"
+                }
+              ],
+              "taps": [
+                {
+                  "dir": "out",
+                  "side": "right",
+                  "bind": ""
+                }
+              ]
+            },
+            {
+              "uid": "n109",
+              "compId": "sau_step",
+              "label": "Step1",
+              "x": -1074,
+              "y": 153,
+              "attrs": [
+                {
+                  "name": "initial",
+                  "value": "0.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Значение до ступени"
+                },
+                {
+                  "name": "final",
+                  "value": "1.0",
+                  "unit": "ед",
+                  "type": "number",
+                  "label": "Значение после ступени"
+                },
+                {
+                  "name": "step_time",
+                  "value": "0.0",
+                  "unit": "с",
+                  "type": "number",
+                  "label": "Время ступенчатого воздействия"
+                }
+              ]
+            },
+            {
+              "uid": "n111",
+              "compId": "l_sum",
+              "label": "X2",
+              "x": -806,
+              "y": 164,
+              "attrs": [
+                {
+                  "name": "Знаки",
+                  "value": "+ −",
+                  "unit": "",
+                  "type": "combo",
+                  "options": [
+                    "+ +",
+                    "+ −",
+                    "− +"
+                  ],
+                  "label": "Знаки коэффициентов входов",
+                  "option_labels": {
+                    "+ +": "Оба входа складываются (+ +)",
+                    "+ −": "Первый вход прибавляется, второй вычитается (+ −)",
+                    "− +": "Первый вход вычитается, второй прибавляется (− +)"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "n113",
+              "compId": "l_sum",
+              "label": "X3",
+              "x": -411,
+              "y": 164,
+              "attrs": [
+                {
+                  "name": "Знаки",
+                  "value": "+ −",
+                  "unit": "",
+                  "type": "combo",
+                  "options": [
+                    "+ +",
+                    "+ −",
+                    "− +"
+                  ],
+                  "label": "Знаки коэффициентов входов",
+                  "option_labels": {
+                    "+ +": "Оба входа складываются (+ +)",
+                    "+ −": "Первый вход прибавляется, второй вычитается (+ −)",
+                    "− +": "Первый вход вычитается, второй прибавляется (− +)"
+                  }
+                }
+              ]
+            },
+            {
+              "uid": "n110",
+              "compId": "l_scope",
+              "label": "OSC1",
+              "x": 1161,
+              "y": 184,
+              "attrs": [
+                {
+                  "name": "Каналов",
+                  "value": "1",
+                  "unit": "",
+                  "type": "number"
+                },
+                {
+                  "name": "Земля каналов",
+                  "value": "Общая",
+                  "type": "combo",
+                  "options": [
+                    "Общая",
+                    "Независимые",
+                    "Виртуальная (поток данных)"
+                  ]
+                },
+                {
+                  "name": "Усиление",
+                  "value": "0.2",
+                  "type": "number"
+                }
+              ]
+            },
+            {
+              "uid": "n114",
+              "compId": "l_scope",
+              "label": "OSC2",
+              "x": 1166,
+              "y": 364,
+              "attrs": [
+                {
+                  "name": "Каналов",
+                  "value": "1",
+                  "unit": "",
+                  "type": "number"
+                },
+                {
+                  "name": "Земля каналов",
+                  "value": "Общая",
+                  "type": "combo",
+                  "options": [
+                    "Общая",
+                    "Независимые",
+                    "Виртуальная (поток данных)"
+                  ]
+                },
+                {
+                  "name": "Усиление",
+                  "value": "0.5",
+                  "type": "number"
+                }
+              ]
+            }
+          ],
+          "wires": [
+            {
+              "from": [
+                "n100",
+                1
+              ],
+              "to": [
+                "n101",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 129,
+                    "y": 216
+                  },
+                  {
+                    "x": 176,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n101",
+                1
+              ],
+              "to": [
+                "n102",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 344,
+                    "y": 216
+                  },
+                  {
+                    "x": 396,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n102",
+                1
+              ],
+              "to": [
+                "n105",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 564,
+                    "y": 216
+                  },
+                  {
+                    "x": 623,
+                    "y": 216
+                  },
+                  {
+                    "x": 623,
+                    "y": 406
+                  },
+                  {
+                    "x": 661,
+                    "y": 406
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n105",
+                1
+              ],
+              "to": [
+                "n106",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 829,
+                    "y": 406
+                  },
+                  {
+                    "x": 906,
+                    "y": 406
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n102",
+                1
+              ],
+              "to": [
+                "n104",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 564,
+                    "y": 216
+                  },
+                  {
+                    "x": 584,
+                    "y": 216
+                  },
+                  {
+                    "x": 584,
+                    "y": 200
+                  },
+                  {
+                    "x": 646,
+                    "y": 200
+                  },
+                  {
+                    "x": 646,
+                    "y": 231
+                  },
+                  {
+                    "x": 666,
+                    "y": 231
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n104",
+                1
+              ],
+              "to": [
+                "n107",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 834,
+                    "y": 231
+                  },
+                  {
+                    "x": 911,
+                    "y": 231
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n103",
+                1
+              ],
+              "to": [
+                "n100",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": -86,
+                    "y": 216
+                  },
+                  {
+                    "x": -39,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n111",
+                2
+              ],
+              "to": [
+                "n108",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": -684,
+                    "y": 216
+                  },
+                  {
+                    "x": -634,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n109",
+                0
+              ],
+              "to": [
+                "n111",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": -906,
+                    "y": 206
+                  },
+                  {
+                    "x": -806,
+                    "y": 206
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n113",
+                2
+              ],
+              "to": [
+                "n103",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": -289,
+                    "y": 216
+                  },
+                  {
+                    "x": -254,
+                    "y": 216
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n106",
+                1
+              ],
+              "to": [
+                "n114",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 1074,
+                    "y": 406
+                  },
+                  {
+                    "x": 1153,
+                    "y": 406
+                  },
+                  {
+                    "x": 1153,
+                    "y": 409
+                  },
+                  {
+                    "x": 1166,
+                    "y": 409
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n107",
+                1
+              ],
+              "to": [
+                "n110",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 1079,
+                    "y": 231
+                  },
+                  {
+                    "x": 1151,
+                    "y": 231
+                  },
+                  {
+                    "x": 1151,
+                    "y": 229
+                  },
+                  {
+                    "x": 1161,
+                    "y": 229
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n107",
+                1
+              ],
+              "to": [
+                "n111",
+                1
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 1079,
+                    "y": 231
+                  },
+                  {
+                    "x": 1100,
+                    "y": 231
+                  },
+                  {
+                    "x": 1100,
+                    "y": 40
+                  },
+                  {
+                    "x": -860,
+                    "y": 40
+                  },
+                  {
+                    "x": -860,
+                    "y": 240
+                  },
+                  {
+                    "x": -806,
+                    "y": 240
+                  },
+                  {
+                    "x": -806,
+                    "y": 226
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n108",
+                1
+              ],
+              "to": [
+                "n113",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": -466,
+                    "y": 206
+                  },
+                  {
+                    "x": -411,
+                    "y": 206
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n106",
+                1
+              ],
+              "to": [
+                "n113",
+                1
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 1074,
+                    "y": 406
+                  },
+                  {
+                    "x": 1085,
+                    "y": 406
+                  },
+                  {
+                    "x": 1085,
+                    "y": 535
+                  },
+                  {
+                    "x": -411,
+                    "y": 535
+                  },
+                  {
+                    "x": -411,
+                    "y": 226
+                  }
+                ]
+              }
+            }
+          ],
+          "groups": []
+        },
+        "object": {
+          "blocks": [],
+          "wires": []
+        },
+        "visual": {
+          "blocks": [],
+          "wires": []
+        },
+        "lab": {
+          "blocks": [],
+          "wires": []
+        }
+      },
+      "vlayout": {
+        "logic:n109": {
+          "w": 710,
+          "h": 500
+        },
+        "logic:n110": {
+          "w": 780,
+          "h": 500,
+          "x": 0,
+          "y": 0
+        },
+        "logic:n114": {
+          "w": 800,
+          "h": 560,
+          "x": 880,
+          "y": 10
+        }
+      }
+    }
+  ],
+  "active": "v1",
+  "simulation": {
+    "duration": "6",
+    "speed": "Реальное время (Live)",
+    "solver": {
+      "profile": "balanced",
+      "backend": "sparse",
+      "options": {},
+      "atol_by_uid": {}
+    }
+  },
+  "labDefinition": {
+    "format": "mars-lab",
+    "version": 2,
+    "id": "lab-power-supply-01",
+    "metadata": {
+      "title": "Исследование электрической цепи",
+      "description": "Демонстрационная лабораторная ORPHYS",
+      "revision": 0,
+      "status": "draft"
+    },
+    "model": {
+      "variants": []
+    },
+    "labUi": {
+      "startPageId": "workspace",
+      "pages": [
+        {
+          "id": "workspace",
+          "title": "Рабочая область",
+          "internal": true,
+          "root": {
+            "id": "root",
+            "type": "grid",
+            "props": {
+              "columns": 1,
+              "gap": 12
+            },
+            "children": []
+          }
+        }
+      ],
+      "theme": {}
+    },
+    "bindings": [],
+    "workflow": {
+      "steps": [],
+      "admissionPolicy": {}
+    },
+    "scenarioLibrary": {
+      "version": 1,
+      "sets": []
+    },
+    "studentPermissions": {
+      "scheme": "view",
+      "writable": [
+        "object.o_r.Сопротивление"
+      ]
+    },
+    "reportSpec": {
+      "title": "Отчёт по лабораторной работе",
+      "gost": {
+        "preset": "lab-report-default",
+        "fontBody": "Times New Roman",
+        "fontSizePt": 14,
+        "lineSpacing": 1.5,
+        "marginsCm": {
+          "left": 3,
+          "right": 1.5,
+          "top": 2,
+          "bottom": 2
+        },
+        "firstLineIndentCm": 1.25,
+        "pageNumbers": true,
+        "titlePage": {
+          "enabled": true,
+          "organization": "",
+          "department": "",
+          "discipline": "",
+          "cityYear": ""
+        },
+        "figureCaption": "Рисунок {n} — {label}",
+        "tableCaption": "Таблица {n} — {label}"
+      },
+      "headerSlots": [
+        {
+          "id": "student",
+          "type": "text",
+          "label": "Студент",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "student"
+        },
+        {
+          "id": "group",
+          "type": "text",
+          "label": "Группа",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "group"
+        },
+        {
+          "id": "teacher",
+          "type": "text",
+          "label": "Преподаватель",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "teacher"
+        },
+        {
+          "id": "variant",
+          "type": "text",
+          "label": "Вариант",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "variant"
+        }
+      ],
+      "sections": [],
+      "templateId": "",
+      "templateDoc": "",
+      "templateSpecPath": "",
+      "labNo": ""
+    },
+    "integrations": {
+      "moodle": {
+        "courseId": "",
+        "theoryUrl": "",
+        "quizId": ""
+      },
+      "executionProfiles": [
+        {
+          "id": "local-virtual",
+          "accessMode": "local",
+          "signalSource": "virtual",
+          "runtimeKind": "simulation",
+          "adapter": "mars-simulation"
+        },
+        {
+          "id": "local-real",
+          "accessMode": "local",
+          "signalSource": "real",
+          "runtimeKind": "hardware",
+          "adapter": "stand-io"
+        },
+        {
+          "id": "remote-virtual",
+          "accessMode": "remote",
+          "signalSource": "virtual",
+          "runtimeKind": "demo",
+          "adapter": "demo-playback"
+        },
+        {
+          "id": "remote-real",
+          "accessMode": "remote",
+          "signalSource": "real",
+          "runtimeKind": "hardware",
+          "adapter": "stand-io"
+        }
+      ],
+      "studentSignalSource": {
+        "local": "virtual",
+        "remote": "real"
+      }
+    }
+  }
+}

@@ -1,0 +1,538 @@
+{
+  "format": "mars-lab",
+  "version": 2,
+  "savedAt": "2026-11-24T18:39:16.154Z",
+  "variants": [
+    {
+      "id": "v1",
+      "name": "Схема 1",
+      "scenes": {
+        "logic": {
+          "blocks": [],
+          "wires": []
+        },
+        "object": {
+          "blocks": [
+            {
+              "uid": "n103",
+              "compId": "vsin",
+              "label": "ES1",
+              "x": 375,
+              "y": 350,
+              "attrs": [
+                {
+                  "name": "Амплитуда",
+                  "value": "10",
+                  "unit": "В",
+                  "type": "number"
+                },
+                {
+                  "name": "Частота",
+                  "value": "305.41",
+                  "unit": "Гц",
+                  "type": "number"
+                },
+                {
+                  "name": "Единицы частоты",
+                  "value": "рад/с",
+                  "type": "combo",
+                  "options": [
+                    "Гц",
+                    "рад/с"
+                  ]
+                },
+                {
+                  "name": "Фаза",
+                  "value": "0",
+                  "unit": "°",
+                  "type": "number"
+                },
+                {
+                  "name": "Задержка",
+                  "value": "0",
+                  "unit": "с",
+                  "type": "number"
+                }
+              ]
+            },
+            {
+              "uid": "n104",
+              "compId": "resistor",
+              "label": "R1",
+              "x": 500,
+              "y": 291,
+              "attrs": [
+                {
+                  "name": "Сопротивление",
+                  "value": "0.01",
+                  "unit": "Ом",
+                  "type": "number"
+                }
+              ]
+            },
+            {
+              "uid": "n105",
+              "compId": "ammeter",
+              "label": "A1",
+              "x": 630,
+              "y": 298,
+              "attrs": [
+                {
+                  "name": "Предел",
+                  "value": "10",
+                  "unit": "А",
+                  "type": "number"
+                }
+              ]
+            },
+            {
+              "uid": "n106",
+              "compId": "voltmeter",
+              "label": "V1",
+              "x": 875,
+              "y": 193,
+              "attrs": [
+                {
+                  "name": "Предел",
+                  "value": "300",
+                  "unit": "В",
+                  "type": "number"
+                }
+              ]
+            },
+            {
+              "uid": "n108",
+              "compId": "wattmeter",
+              "label": "W1",
+              "x": 725,
+              "y": 298,
+              "attrs": [
+                {
+                  "name": "Предел",
+                  "value": "1000",
+                  "unit": "Вт",
+                  "type": "number"
+                }
+              ]
+            },
+            {
+              "uid": "n109",
+              "compId": "inductor",
+              "label": "L1",
+              "x": 855,
+              "y": 291,
+              "attrs": [
+                {
+                  "name": "Индуктивность",
+                  "value": "0.2",
+                  "unit": "Гн",
+                  "type": "number"
+                }
+              ]
+            },
+            {
+              "uid": "n110",
+              "compId": "capacitor",
+              "label": "C1",
+              "x": 940,
+              "y": 396,
+              "attrs": [
+                {
+                  "name": "Ёмкость",
+                  "value": "53",
+                  "unit": "мкФ",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            },
+            {
+              "uid": "n111",
+              "compId": "junction",
+              "label": "J1",
+              "x": 610,
+              "y": 320,
+              "attrs": []
+            },
+            {
+              "uid": "n112",
+              "compId": "junction",
+              "label": "J2",
+              "x": 805,
+              "y": 320,
+              "attrs": []
+            },
+            {
+              "uid": "n113",
+              "compId": "junction",
+              "label": "J3",
+              "x": 830,
+              "y": 320,
+              "attrs": []
+            },
+            {
+              "uid": "n114",
+              "compId": "junction",
+              "label": "J4",
+              "x": 985,
+              "y": 320,
+              "attrs": []
+            },
+            {
+              "uid": "n115",
+              "compId": "ground",
+              "label": "X1",
+              "x": 958,
+              "y": 534,
+              "attrs": []
+            },
+            {
+              "uid": "n116",
+              "compId": "junction",
+              "label": "J5",
+              "x": 985,
+              "y": 490,
+              "attrs": []
+            },
+            {
+              "uid": "n117",
+              "compId": "w_chart",
+              "label": "XY1",
+              "x": 634,
+              "y": 543,
+              "attrs": [
+                {
+                  "name": "Заголовок",
+                  "value": "График",
+                  "type": "string"
+                },
+                {
+                  "name": "Настройка графика",
+                  "value": "{\"x\":{\"source\":\"time\",\"metric\":\"\"},\"ys\":[{\"source\":\"core\",\"metric\":\"I(A1)\",\"derivative\":0,\"hidden\":false},{\"source\":\"core\",\"metric\":\"V(4)-V(5)\",\"derivative\":0,\"hidden\":false},{\"source\":\"core\",\"metric\":\"V(3)*I(W1)\",\"derivative\":0,\"hidden\":false}]}",
+                  "type": "chart-config"
+                }
+              ],
+              "state": false
+            }
+          ],
+          "wires": [
+            {
+              "from": [
+                "n104",
+                0
+              ],
+              "to": [
+                "n103",
+                0
+              ]
+            },
+            {
+              "from": [
+                "n108",
+                0
+              ],
+              "to": [
+                "n105",
+                1
+              ]
+            },
+            {
+              "from": [
+                "n105",
+                0
+              ],
+              "to": [
+                "n111",
+                0
+              ]
+            },
+            {
+              "from": [
+                "n111",
+                0
+              ],
+              "to": [
+                "n104",
+                1
+              ]
+            },
+            {
+              "from": [
+                "n112",
+                0
+              ],
+              "to": [
+                "n108",
+                1
+              ]
+            },
+            {
+              "from": [
+                "n109",
+                0
+              ],
+              "to": [
+                "n113",
+                0
+              ]
+            },
+            {
+              "from": [
+                "n113",
+                0
+              ],
+              "to": [
+                "n112",
+                0
+              ]
+            },
+            {
+              "from": [
+                "n106",
+                0
+              ],
+              "to": [
+                "n113",
+                0
+              ]
+            },
+            {
+              "from": [
+                "n110",
+                0
+              ],
+              "to": [
+                "n114",
+                0
+              ]
+            },
+            {
+              "from": [
+                "n114",
+                0
+              ],
+              "to": [
+                "n109",
+                1
+              ]
+            },
+            {
+              "from": [
+                "n106",
+                1
+              ],
+              "to": [
+                "n114",
+                0
+              ]
+            },
+            {
+              "from": [
+                "n103",
+                1
+              ],
+              "to": [
+                "n116",
+                0
+              ]
+            },
+            {
+              "from": [
+                "n116",
+                0
+              ],
+              "to": [
+                "n110",
+                1
+              ]
+            },
+            {
+              "from": [
+                "n115",
+                0
+              ],
+              "to": [
+                "n116",
+                0
+              ]
+            }
+          ],
+          "groups": []
+        },
+        "visual": {
+          "blocks": [],
+          "wires": []
+        },
+        "lab": {
+          "blocks": [],
+          "wires": []
+        }
+      },
+      "vlayout": {}
+    }
+  ],
+  "active": "v1",
+  "simulation": {
+    "duration": "0.100",
+    "speed": "Реальное время (Live)"
+  },
+  "labDefinition": {
+    "format": "mars-lab",
+    "version": 2,
+    "id": "lab-power-supply-01",
+    "metadata": {
+      "title": "Исследование электрической цепи",
+      "description": "Демонстрационная лабораторная MARS",
+      "revision": 0,
+      "status": "draft"
+    },
+    "model": {
+      "variants": []
+    },
+    "labUi": {
+      "startPageId": "workspace",
+      "pages": [
+        {
+          "id": "workspace",
+          "title": "Рабочая область",
+          "internal": true,
+          "root": {
+            "id": "root",
+            "type": "grid",
+            "props": {
+              "columns": 1,
+              "gap": 12
+            },
+            "children": []
+          }
+        }
+      ],
+      "theme": {}
+    },
+    "bindings": [],
+    "workflow": {
+      "steps": [],
+      "admissionPolicy": {}
+    },
+    "studentPermissions": {
+      "scheme": "view",
+      "writable": [
+        "object.o_r.Сопротивление"
+      ]
+    },
+    "reportSpec": {
+      "title": "Отчёт по лабораторной работе",
+      "gost": {
+        "preset": "lab-report-default",
+        "fontBody": "Times New Roman",
+        "fontSizePt": 14,
+        "lineSpacing": 1.5,
+        "marginsCm": {
+          "left": 3,
+          "right": 1.5,
+          "top": 2,
+          "bottom": 2
+        },
+        "firstLineIndentCm": 1.25,
+        "pageNumbers": true,
+        "titlePage": {
+          "enabled": true,
+          "organization": "",
+          "department": "",
+          "discipline": "",
+          "cityYear": ""
+        },
+        "figureCaption": "Рисунок {n} — {label}",
+        "tableCaption": "Таблица {n} — {label}"
+      },
+      "headerSlots": [
+        {
+          "id": "student",
+          "type": "text",
+          "label": "Студент",
+          "multiline": true,
+          "source": "manual",
+          "binding": "",
+          "auto": "student"
+        },
+        {
+          "id": "group",
+          "type": "text",
+          "label": "Группа",
+          "multiline": true,
+          "source": "manual",
+          "binding": "",
+          "auto": "group"
+        },
+        {
+          "id": "teacher",
+          "type": "text",
+          "label": "Преподаватель",
+          "multiline": true,
+          "source": "manual",
+          "binding": "",
+          "auto": "teacher"
+        },
+        {
+          "id": "variant",
+          "type": "text",
+          "label": "Вариант",
+          "multiline": true,
+          "source": "manual",
+          "binding": "",
+          "auto": "variant"
+        }
+      ],
+      "sections": [],
+      "templateId": "",
+      "templateDoc": "",
+      "templateSpecPath": "",
+      "labNo": ""
+    },
+    "integrations": {
+      "moodle": {
+        "courseId": "",
+        "theoryUrl": "",
+        "quizId": ""
+      },
+      "executionProfiles": [
+        {
+          "id": "local-virtual",
+          "accessMode": "local",
+          "signalSource": "virtual",
+          "runtimeKind": "simulation",
+          "adapter": "mars-simulation"
+        },
+        {
+          "id": "local-real",
+          "accessMode": "local",
+          "signalSource": "real",
+          "runtimeKind": "hardware",
+          "adapter": "stand-io"
+        },
+        {
+          "id": "remote-virtual",
+          "accessMode": "remote",
+          "signalSource": "virtual",
+          "runtimeKind": "demo",
+          "adapter": "demo-playback"
+        },
+        {
+          "id": "remote-real",
+          "accessMode": "remote",
+          "signalSource": "real",
+          "runtimeKind": "hardware",
+          "adapter": "stand-io"
+        }
+      ],
+      "studentSignalSource": {
+        "local": "virtual",
+        "remote": "real"
+      }
+    },
+    "scenarioLibrary": {
+      "version": 1,
+      "sets": []
+    }
+  }
+}

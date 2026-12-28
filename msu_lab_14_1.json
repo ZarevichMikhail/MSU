@@ -1,0 +1,1249 @@
+{
+  "format": "mars-lab",
+  "version": 2,
+  "formulaProjectId": "formula-project-348fb47c-41bf-417a-b204-2739269ffd85",
+  "savedAt": "2026-12-18T12:17:52.316Z",
+  "variants": [
+    {
+      "id": "v1",
+      "name": "Схема 1",
+      "scenes": {
+        "logic": {
+          "blocks": [],
+          "wires": []
+        },
+        "object": {
+          "blocks": [
+            {
+              "uid": "n103",
+              "compId": "vsin",
+              "label": "ES1",
+              "x": 116.5,
+              "y": 31,
+              "attrs": [
+                {
+                  "name": "Амплитуда",
+                  "value": "536",
+                  "unit": "В",
+                  "type": "number"
+                },
+                {
+                  "name": "Частота",
+                  "value": "314",
+                  "unit": "Гц",
+                  "type": "number"
+                },
+                {
+                  "name": "Единицы частоты",
+                  "value": "рад/с",
+                  "type": "combo",
+                  "options": [
+                    "Гц",
+                    "рад/с"
+                  ]
+                },
+                {
+                  "name": "Фаза",
+                  "value": "-90",
+                  "unit": "°",
+                  "type": "number"
+                },
+                {
+                  "name": "Задержка",
+                  "value": "0",
+                  "unit": "с",
+                  "type": "number"
+                }
+              ]
+            },
+            {
+              "uid": "n105",
+              "compId": "inductor",
+              "label": "L1",
+              "x": 420,
+              "y": -44,
+              "attrs": [
+                {
+                  "name": "Индуктивность",
+                  "value": "63.5",
+                  "unit": "мГн",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            },
+            {
+              "uid": "n107",
+              "compId": "inductor",
+              "label": "L2",
+              "x": 540,
+              "y": -54,
+              "attrs": [
+                {
+                  "name": "Индуктивность",
+                  "value": "127",
+                  "unit": "мГн",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            },
+            {
+              "uid": "n109",
+              "compId": "resistor",
+              "label": "R3",
+              "x": 230,
+              "y": 111,
+              "attrs": [
+                {
+                  "name": "Сопротивление",
+                  "value": "40",
+                  "unit": "Ом",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            },
+            {
+              "uid": "n110",
+              "compId": "resistor",
+              "label": "R2",
+              "x": 420,
+              "y": 101,
+              "attrs": [
+                {
+                  "name": "Сопротивление",
+                  "value": "20",
+                  "unit": "Ом",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            },
+            {
+              "uid": "n111",
+              "compId": "resistor",
+              "label": "R1",
+              "x": 540,
+              "y": 106,
+              "attrs": [
+                {
+                  "name": "Сопротивление",
+                  "value": "30",
+                  "unit": "Ом",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            },
+            {
+              "uid": "n112",
+              "compId": "resistor",
+              "label": "R4",
+              "x": 325,
+              "y": 231,
+              "attrs": [
+                {
+                  "name": "Сопротивление",
+                  "value": "50",
+                  "unit": "Ом",
+                  "type": "number"
+                }
+              ]
+            },
+            {
+              "uid": "n113",
+              "compId": "junction",
+              "label": "J3",
+              "x": 465,
+              "y": 259,
+              "attrs": []
+            },
+            {
+              "uid": "n117",
+              "compId": "ground",
+              "label": "X1",
+              "x": 108,
+              "y": 299,
+              "attrs": []
+            },
+            {
+              "uid": "n121",
+              "compId": "w_chart",
+              "label": "XY1",
+              "x": 344,
+              "y": 348,
+              "attrs": [
+                {
+                  "name": "Заголовок",
+                  "value": "График",
+                  "type": "string"
+                },
+                {
+                  "name": "Настройка графика",
+                  "value": "{\"x\":{\"source\":\"time\",\"metric\":\"\"},\"ys\":[{\"source\":\"n122\",\"metric\":\"reading\",\"derivative\":0,\"hidden\":false},{\"source\":\"n138\",\"metric\":\"reading\",\"derivative\":0,\"hidden\":false}]}",
+                  "type": "chart-config"
+                }
+              ],
+              "state": false,
+              "chartInputs": 3
+            },
+            {
+              "uid": "n122",
+              "compId": "voltmeter",
+              "label": "V1",
+              "x": -15,
+              "y": -2,
+              "attrs": [
+                {
+                  "name": "Предел",
+                  "value": "300",
+                  "unit": "В",
+                  "type": "number"
+                }
+              ],
+              "rot": 1,
+              "taps": [
+                {
+                  "dir": "out",
+                  "side": "right",
+                  "bind": ""
+                }
+              ]
+            },
+            {
+              "uid": "n127",
+              "compId": "junction",
+              "label": "J7",
+              "x": 134,
+              "y": 145,
+              "attrs": []
+            },
+            {
+              "uid": "n136",
+              "compId": "ammeter",
+              "label": "A2",
+              "x": 440,
+              "y": -152,
+              "attrs": [
+                {
+                  "name": "Предел",
+                  "value": "10",
+                  "unit": "А",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            },
+            {
+              "uid": "n137",
+              "compId": "ammeter",
+              "label": "A3",
+              "x": 250,
+              "y": -142,
+              "attrs": [
+                {
+                  "name": "Предел",
+                  "value": "10",
+                  "unit": "А",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            },
+            {
+              "uid": "n138",
+              "compId": "ammeter",
+              "label": "A4",
+              "x": 190,
+              "y": 233,
+              "attrs": [
+                {
+                  "name": "Предел",
+                  "value": "10",
+                  "unit": "А",
+                  "type": "number"
+                }
+              ],
+              "rot": 0,
+              "taps": [
+                {
+                  "dir": "out",
+                  "side": "right",
+                  "bind": ""
+                }
+              ]
+            },
+            {
+              "uid": "n139",
+              "compId": "ammeter",
+              "label": "A1",
+              "x": 560,
+              "y": -147,
+              "attrs": [
+                {
+                  "name": "Предел",
+                  "value": "10",
+                  "unit": "А",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            },
+            {
+              "uid": "n140",
+              "compId": "junction",
+              "label": "J3",
+              "x": 465,
+              "y": -175,
+              "attrs": []
+            },
+            {
+              "uid": "n141",
+              "compId": "junction",
+              "label": "J4",
+              "x": 275,
+              "y": -175,
+              "attrs": []
+            },
+            {
+              "uid": "n142",
+              "compId": "junction",
+              "label": "J5",
+              "x": 135,
+              "y": -175,
+              "attrs": []
+            },
+            {
+              "uid": "n143",
+              "compId": "junction",
+              "label": "J6",
+              "x": 275,
+              "y": 255,
+              "attrs": []
+            },
+            {
+              "uid": "n144",
+              "compId": "junction",
+              "label": "J7",
+              "x": 134,
+              "y": 250,
+              "attrs": []
+            },
+            {
+              "uid": "n162",
+              "compId": "capacitor",
+              "label": "C1",
+              "x": 230,
+              "y": -24,
+              "attrs": [
+                {
+                  "name": "Ёмкость",
+                  "value": "79.618",
+                  "unit": "мкФ",
+                  "type": "number"
+                }
+              ],
+              "rot": 1
+            }
+          ],
+          "wires": [
+            {
+              "from": [
+                "n110",
+                1
+              ],
+              "to": [
+                "n113",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 465,
+                    "y": 175
+                  },
+                  {
+                    "x": 465,
+                    "y": 259
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n113",
+                0
+              ],
+              "to": [
+                "n112",
+                1
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 465,
+                    "y": 259
+                  },
+                  {
+                    "x": 465,
+                    "y": 260
+                  },
+                  {
+                    "x": 415,
+                    "y": 260
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n111",
+                1
+              ],
+              "to": [
+                "n113",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 585,
+                    "y": 180
+                  },
+                  {
+                    "x": 585,
+                    "y": 260
+                  },
+                  {
+                    "x": 465,
+                    "y": 260
+                  },
+                  {
+                    "x": 465,
+                    "y": 259
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n111",
+                0
+              ],
+              "to": [
+                "n107",
+                1
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 585,
+                    "y": 90
+                  },
+                  {
+                    "x": 585,
+                    "y": 20
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n110",
+                0
+              ],
+              "to": [
+                "n105",
+                1
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 465,
+                    "y": 85
+                  },
+                  {
+                    "x": 465,
+                    "y": 30
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n103",
+                1
+              ],
+              "to": [
+                "n127",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 135,
+                    "y": 89
+                  },
+                  {
+                    "x": 135,
+                    "y": 109
+                  },
+                  {
+                    "x": 134,
+                    "y": 109
+                  },
+                  {
+                    "x": 134,
+                    "y": 145
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n122",
+                1
+              ],
+              "to": [
+                "n127",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 17,
+                    "y": 45
+                  },
+                  {
+                    "x": 17,
+                    "y": 145
+                  },
+                  {
+                    "x": 134,
+                    "y": 145
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n121",
+                1
+              ],
+              "to": [
+                "n122",
+                2
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 344,
+                    "y": 411
+                  },
+                  {
+                    "x": 3,
+                    "y": 411
+                  },
+                  {
+                    "x": 3,
+                    "y": 45
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n107",
+                0
+              ],
+              "to": [
+                "n139",
+                1
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 585,
+                    "y": -70
+                  },
+                  {
+                    "x": 585,
+                    "y": -100
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n136",
+                1
+              ],
+              "to": [
+                "n105",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 465,
+                    "y": -105
+                  },
+                  {
+                    "x": 465,
+                    "y": -60
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n139",
+                0
+              ],
+              "to": [
+                "n140",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 585,
+                    "y": -150
+                  },
+                  {
+                    "x": 585,
+                    "y": -175
+                  },
+                  {
+                    "x": 465,
+                    "y": -175
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n140",
+                0
+              ],
+              "to": [
+                "n136",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 465,
+                    "y": -175
+                  },
+                  {
+                    "x": 465,
+                    "y": -155
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n137",
+                0
+              ],
+              "to": [
+                "n141",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 275,
+                    "y": -145
+                  },
+                  {
+                    "x": 275,
+                    "y": -175
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n141",
+                0
+              ],
+              "to": [
+                "n140",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 275,
+                    "y": -175
+                  },
+                  {
+                    "x": 465,
+                    "y": -175
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n103",
+                0
+              ],
+              "to": [
+                "n142",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 135,
+                    "y": 31
+                  },
+                  {
+                    "x": 135,
+                    "y": -175
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n142",
+                0
+              ],
+              "to": [
+                "n141",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 135,
+                    "y": -175
+                  },
+                  {
+                    "x": 275,
+                    "y": -175
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n122",
+                0
+              ],
+              "to": [
+                "n142",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 10,
+                    "y": -5
+                  },
+                  {
+                    "x": 10,
+                    "y": -175
+                  },
+                  {
+                    "x": 135,
+                    "y": -175
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n112",
+                0
+              ],
+              "to": [
+                "n143",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 325,
+                    "y": 260
+                  },
+                  {
+                    "x": 275,
+                    "y": 260
+                  },
+                  {
+                    "x": 275,
+                    "y": 255
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n143",
+                0
+              ],
+              "to": [
+                "n109",
+                1
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 275,
+                    "y": 255
+                  },
+                  {
+                    "x": 275,
+                    "y": 185
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n138",
+                1
+              ],
+              "to": [
+                "n143",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 240,
+                    "y": 248
+                  },
+                  {
+                    "x": 260,
+                    "y": 248
+                  },
+                  {
+                    "x": 260,
+                    "y": 255
+                  },
+                  {
+                    "x": 275,
+                    "y": 255
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n117",
+                0
+              ],
+              "to": [
+                "n144",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 135,
+                    "y": 299
+                  },
+                  {
+                    "x": 135,
+                    "y": 279
+                  },
+                  {
+                    "x": 134,
+                    "y": 279
+                  },
+                  {
+                    "x": 134,
+                    "y": 250
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n144",
+                0
+              ],
+              "to": [
+                "n127",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 134,
+                    "y": 250
+                  },
+                  {
+                    "x": 134,
+                    "y": 145
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n138",
+                0
+              ],
+              "to": [
+                "n144",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 190,
+                    "y": 255
+                  },
+                  {
+                    "x": 170,
+                    "y": 255
+                  },
+                  {
+                    "x": 170,
+                    "y": 250
+                  },
+                  {
+                    "x": 134,
+                    "y": 250
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n121",
+                0
+              ],
+              "to": [
+                "n138",
+                2
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 344,
+                    "y": 391
+                  },
+                  {
+                    "x": 260,
+                    "y": 391
+                  },
+                  {
+                    "x": 260,
+                    "y": 262
+                  },
+                  {
+                    "x": 240,
+                    "y": 262
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n162",
+                0
+              ],
+              "to": [
+                "n137",
+                1
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 275,
+                    "y": -40
+                  },
+                  {
+                    "x": 275,
+                    "y": -85
+                  },
+                  {
+                    "x": 260,
+                    "y": -85
+                  },
+                  {
+                    "x": 260,
+                    "y": -75
+                  },
+                  {
+                    "x": 275,
+                    "y": -75
+                  },
+                  {
+                    "x": 275,
+                    "y": -95
+                  }
+                ]
+              }
+            },
+            {
+              "from": [
+                "n162",
+                1
+              ],
+              "to": [
+                "n109",
+                0
+              ],
+              "wd": {
+                "manual": true,
+                "points": [
+                  {
+                    "x": 275,
+                    "y": 50
+                  },
+                  {
+                    "x": 275,
+                    "y": 95
+                  }
+                ]
+              }
+            }
+          ],
+          "groups": []
+        },
+        "visual": {
+          "blocks": [],
+          "wires": []
+        },
+        "lab": {
+          "blocks": [],
+          "wires": []
+        }
+      },
+      "vlayout": {
+        "object:n121": {
+          "x": 0,
+          "y": 50
+        },
+        "object:n135": {
+          "x": 520,
+          "y": 330
+        },
+        "object:n139": {
+          "x": 30,
+          "y": 430
+        },
+        "object:n137": {
+          "x": 580,
+          "y": 470
+        },
+        "object:n136": {
+          "x": 300,
+          "y": 440
+        },
+        "object:n138": {
+          "x": 600,
+          "y": 260
+        }
+      }
+    }
+  ],
+  "active": "v1",
+  "simulation": {
+    "duration": "5",
+    "speed": "Реальное время (Live)",
+    "solver": {
+      "profile": "balanced",
+      "backend": "sparse",
+      "options": {
+        "h": 0.001
+      },
+      "atol_by_uid": {}
+    }
+  },
+  "labDefinition": {
+    "format": "mars-lab",
+    "version": 2,
+    "id": "lab-power-supply-01",
+    "metadata": {
+      "title": "Исследование электрической цепи",
+      "description": "Демонстрационная лабораторная ORPHYS",
+      "revision": 0,
+      "status": "draft"
+    },
+    "model": {
+      "variants": []
+    },
+    "labUi": {
+      "startPageId": "workspace",
+      "pages": [
+        {
+          "id": "workspace",
+          "title": "Рабочая область",
+          "internal": true,
+          "root": {
+            "id": "root",
+            "type": "grid",
+            "props": {
+              "columns": 1,
+              "gap": 12
+            },
+            "children": []
+          }
+        }
+      ],
+      "theme": {}
+    },
+    "bindings": [],
+    "workflow": {
+      "steps": [],
+      "admissionPolicy": {}
+    },
+    "scenarioLibrary": {
+      "version": 1,
+      "sets": []
+    },
+    "studentPermissions": {
+      "scheme": "view",
+      "writable": [
+        "object.o_r.Сопротивление"
+      ]
+    },
+    "reportSpec": {
+      "title": "Отчёт по лабораторной работе",
+      "gost": {
+        "preset": "lab-report-default",
+        "fontBody": "Times New Roman",
+        "fontSizePt": 14,
+        "lineSpacing": 1.5,
+        "marginsCm": {
+          "left": 3,
+          "right": 1.5,
+          "top": 2,
+          "bottom": 2
+        },
+        "firstLineIndentCm": 1.25,
+        "pageNumbers": true,
+        "titlePage": {
+          "enabled": true,
+          "organization": "",
+          "department": "",
+          "discipline": "",
+          "cityYear": ""
+        },
+        "figureCaption": "Рисунок {n} — {label}",
+        "tableCaption": "Таблица {n} — {label}"
+      },
+      "headerSlots": [
+        {
+          "id": "student",
+          "type": "text",
+          "label": "Студент",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "student"
+        },
+        {
+          "id": "group",
+          "type": "text",
+          "label": "Группа",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "group"
+        },
+        {
+          "id": "teacher",
+          "type": "text",
+          "label": "Преподаватель",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "teacher"
+        },
+        {
+          "id": "variant",
+          "type": "text",
+          "label": "Вариант",
+          "multiline": false,
+          "source": "manual",
+          "binding": "",
+          "auto": "variant"
+        }
+      ],
+      "sections": [],
+      "templateId": "",
+      "templateDoc": "",
+      "templateSpecPath": "",
+      "labNo": ""
+    },
+    "integrations": {
+      "moodle": {
+        "courseId": "",
+        "theoryUrl": "",
+        "quizId": ""
+      },
+      "executionProfiles": [
+        {
+          "id": "local-virtual",
+          "accessMode": "local",
+          "signalSource": "virtual",
+          "runtimeKind": "simulation",
+          "adapter": "mars-simulation"
+        },
+        {
+          "id": "local-real",
+          "accessMode": "local",
+          "signalSource": "real",
+          "runtimeKind": "hardware",
+          "adapter": "stand-io"
+        },
+        {
+          "id": "remote-virtual",
+          "accessMode": "remote",
+          "signalSource": "virtual",
+          "runtimeKind": "demo",
+          "adapter": "demo-playback"
+        },
+        {
+          "id": "remote-real",
+          "accessMode": "remote",
+          "signalSource": "real",
+          "runtimeKind": "hardware",
+          "adapter": "stand-io"
+        }
+      ],
+      "studentSignalSource": {
+        "local": "virtual",
+        "remote": "real"
+      }
+    }
+  }
+}
